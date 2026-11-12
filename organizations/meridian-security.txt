@@ -1,13 +1,13 @@
 Meridian Security
-Civilian law enforcement and emergency response aboard Meridian Freeport
+Civilian law enforcement and emergency response aboard Meridian Station
 
 Organization type: Station security and law enforcement
-Jurisdiction: Meridian Freeport
+Jurisdiction: Meridian Station
 Primary responsibilities: Law enforcement, public safety, criminal investigation, emergency response
 Notable personnel: Commander Elian Rourke, Tactical Security Specialist Nathan Arden
 
 Overview
-Meridian Security is the principal law enforcement and public safety organization aboard Meridian Freeport. It maintains order across the station's residential, commercial, entertainment, and industrial districts, serving a diverse population of residents, visitors, merchants, and spacecraft crews.
+Meridian Security is the principal law enforcement and public safety organization aboard Meridian Station. It maintains order across the station's residential, commercial, entertainment, and industrial districts, serving a diverse population of residents, visitors, merchants, and spacecraft crews.
 
 Its responsibilities range from routine patrols and criminal investigations to emergency management and armed tactical operations. As a civilian institution, Meridian Security must balance effective enforcement with the rights and freedoms that make the station an attractive destination for commerce and settlement.
 

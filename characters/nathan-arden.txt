@@ -8,13 +8,13 @@ Gender: Male
 Homeworld: Lusha-IV
 Occupation: Tactical Security Specialist, Meridian Security
 Former affiliation: Velgan Sentinels
-Residence: Meridian Freeport, Perseus Frontier
+Residence: Meridian Station, Perseus Frontier
 Relationship status: In a committed relationship with Vaelith Sarenvar
 
 Overview
 Nathan Arden is a human security specialist and former member of the Velgan Sentinels, an elite independent security organization operating in some of the galaxy's most dangerous regions.
 
-After nearly a decade working in commercial security, frontier protection, and high-risk tactical operations, Nathan relocated to Meridian Freeport in search of a quieter, more stable life. He subsequently joined Meridian Security, where he became the leader of a six-person heavy-response squad.
+After nearly a decade working in commercial security, frontier protection, and high-risk tactical operations, Nathan relocated to Meridian Station in search of a quieter, more stable life. He subsequently joined Meridian Security, where he became the leader of a six-person heavy-response squad.
 
 Despite his extensive combat experience, Nathan is personable, humorous, and generally unassuming. He takes his professional responsibilities seriously but has little patience for unnecessary displays of authority or military posturing.
 
@@ -80,10 +80,10 @@ Nathan eventually qualified for demanding protective assignments and participate
 
 His service left him with considerable practical experience, several injuries, and a lasting appreciation for the importance of protecting both colleagues and civilians.
 
-Relocation to Meridian Freeport
+Relocation to Meridian Station
 After years of dangerous assignments, Nathan decided to leave frontier security work behind.
 
-He relocated to Meridian Freeport hoping to establish a more ordinary life, find stable employment, and spend less time worrying about whether he or his colleagues would survive their next assignment.
+He relocated to Meridian Station hoping to establish a more ordinary life, find stable employment, and spend less time worrying about whether he or his colleagues would survive their next assignment.
 
 He joined Meridian Security as a Tactical Security Specialist and was assigned leadership of a six-person heavy-response squad.
 
@@ -105,7 +105,7 @@ Elias Chao: A compassionate human officer known for his religious faith and comm
 Nathan's relationships with his squad members were shaped by mutual trust, shared training, and the expectation that each person would protect the others when necessary.
 
 The Drakari Assault on Meridian
-Nathan was on duty when Drakari insurgent forces launched a coordinated attack against Meridian Freeport.
+Nathan was on duty when Drakari insurgent forces launched a coordinated attack against Meridian Station.
 
 The assault involved warships, boarding craft, and armed insurgents attempting to seize strategically important station facilities.
 

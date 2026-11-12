@@ -1,13 +1,13 @@
 Abyssal Consulate
-Diplomatic representation aboard Meridian Freeport
+Diplomatic representation aboard Meridian Station
 
 Organization type: Diplomatic mission
-Location: Meridian Freeport, Perseus Frontier
+Location: Meridian Station, Perseus Frontier
 Affiliation: Abyssal diplomatic service
 Notable personnel: Vaelith Sarenvar
 
 Overview
-The Abyssal Consulate is the permanent diplomatic mission representing Abyssal interests aboard Meridian Freeport. It serves as the principal liaison between Abyssal authorities and the station's independent administration, supporting political relations, commerce, and the welfare of Abyssal citizens.
+The Abyssal Consulate is the permanent diplomatic mission representing Abyssal interests aboard Meridian Station. It serves as the principal liaison between Abyssal authorities and the station's independent administration, supporting political relations, commerce, and the welfare of Abyssal citizens.
 
 Meridian's position as a major interstellar commercial hub makes the consulate an important institution for travelers, merchants, and diplomatic personnel operating throughout the Perseus Frontier.
 

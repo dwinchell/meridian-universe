@@ -2,7 +2,7 @@ The Arden Oversight Hearing
 Civilian review of the Freight Hub Four engagement
 
 Event type: Civilian oversight proceeding
-Location: Meridian Freeport
+Location: Meridian Station
 Presiding authority: Civilian Oversight Board
 Subject: Tactical Security Specialist Nathan Arden
 Legal counsel: Adrian Voss
@@ -10,7 +10,7 @@ Expert witness: Commander Sera Kest
 Outcome: Allegation not sustained; no disciplinary sanction
 
 Overview
-The Arden Oversight Hearing was a civilian review of Tactical Security Specialist Nathan Arden's conduct during the Drakari assault on Meridian Freeport.
+The Arden Oversight Hearing was a civilian review of Tactical Security Specialist Nathan Arden's conduct during the Drakari assault on Meridian Station.
 
 The proceedings examined Arden's decision to deploy fragmentation grenades against entrenched insurgents at Freight Hub Four, an action that defeated the enemy positions but caused the death of civilian cargo supervisor Nessa Varr.
 

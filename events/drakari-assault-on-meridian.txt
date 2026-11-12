@@ -1,15 +1,15 @@
 The Drakari Assault on Meridian
-A coordinated insurgent attack against Meridian Freeport
+A coordinated insurgent attack against Meridian Station
 
 Event type: Military assault / attempted station seizure
-Location: Meridian Freeport, Perseus Frontier
+Location: Meridian Station, Perseus Frontier
 Belligerents: Drakari insurgents; Meridian Security and station defenders
 Outcome: Insurgent forces defeated; station retained
 Notable casualties: Officer Elias Chao; civilian Nessa Varr
 Civilian lives saved: 47 passengers aboard a threatened transit train
 
 Overview
-The Drakari Assault on Meridian was a coordinated military attack against Meridian Freeport by an armed Drakari insurgent faction. The attackers sought to seize the station and exploit its strategic position, extensive docking facilities, and commercial infrastructure as a base for further operations.
+The Drakari Assault on Meridian was a coordinated military attack against Meridian Station by an armed Drakari insurgent faction. The attackers sought to seize the station and exploit its strategic position, extensive docking facilities, and commercial infrastructure as a base for further operations.
 
 The assault began at approximately 02:17 station time, when insurgent warships and boarding craft attacked Meridian's defenses. Armed boarding parties subsequently penetrated the station, engaging security personnel and threatening critical infrastructure.
 
